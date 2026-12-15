@@ -1,0 +1,77 @@
+body { font-size: 16px; }
+.navbar-nav { width: 72%; justify-content: flex-end; }
+.navbar-nav > li { flex-basis: 25%; }
+.demo-header h1 { margin-bottom: 8px; }
+.demo-header h3 { margin-top: 0; margin-bottom: 6px; }
+.english-title { color: #777; font-size: 15px; margin: 0 0 16px; text-align: center; }
+.sec p { text-align: left; }
+.sec[id] { scroll-margin-top: 62px; }
+.section-note { color: #555; }
+.course-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 10px 0 18px; }
+.course-facts > div { border-top: 2px solid #8c1515; padding: 12px 14px; background: #f7f6f1; }
+.course-facts span { display: block; color: #5f5b58; font-size: 13px; margin-bottom: 5px; }
+.course-facts strong { display: block; font-size: 18px; }
+.course-detail { color: #4e4e4e; }
+.course-team { margin-top: 20px; padding-top: 14px; border-top: 1px solid #ddd; }
+.course-team h3 { margin: 0 0 12px; font-size: 16px; }
+.team-members { display: flex; flex-wrap: wrap; gap: 16px; }
+.team-member { width: 152px; margin: 0; padding: 14px; text-align: center; background: #f7f6f1; border-radius: 6px; }
+.team-member img { display: block; width: 112px; height: 112px; margin: 0 auto 9px; border-radius: 50%; object-fit: cover; }
+.team-member-deng img { object-position: 50% 38%; }
+.team-member-zhong img { object-position: 52% 48%; }
+.team-member figcaption { font-weight: 600; }
+.overview-sources { font-size: 14px; color: #666; margin-bottom: 0; }
+.course-table .col-number { width: 6%; }
+.course-table .col-hours { width: 6%; }
+.course-table .col-lesson { width: 42%; }
+.course-table .col-reading { width: 28%; }
+.course-table .col-project { width: 18%; }
+.course-table .lec-title { font-weight: 600; }
+.course-table .lec-desc { color: #555; font-weight: 400; line-height: 1.55; }
+.lesson-materials { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 10px; }
+.media-placeholder { color: #9d7c7c; font-size: 15px; font-weight: 600; cursor: default; }
+.lesson-readings { font-size: 15px; color: #333; line-height: 1.5; }
+.lesson-readings strong { display: block; margin-bottom: 3px; }
+.lesson-readings ul { margin: 0; padding-left: 20px; }
+.lesson-readings li { margin: 0 0 7px; }
+.reading-kind { display: inline-block; margin-right: 5px; padding: 0 4px; border-radius: 2px; background: #eee9e6; color: #685e59; font-size: 12px; line-height: 1.55; vertical-align: 1px; }
+.lesson-readings a { text-decoration: underline; text-underline-offset: 2px; }
+.lesson-projects { font-size: 14px; line-height: 1.45; }
+.lesson-projects ul { margin: 0; padding-left: 18px; }
+.lesson-projects li { margin-bottom: 9px; overflow-wrap: anywhere; }
+.lesson-projects a { font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.project-brief { display: block; color: #555; font-size: 13px; }
+.assessment-table th:nth-child(1) { width: 18%; }
+.assessment-table th:nth-child(2) { width: 52%; }
+.assessment-table th:nth-child(3) { width: 12%; }
+.assessment-table th:nth-child(4) { width: 18%; }
+.assessment-table td:last-child { min-width: 110px; }
+.book-list { padding-left: 24px; }
+.book-list li { padding-left: 3px; margin-bottom: 9px; line-height: 1.6; }
+.demo-footer a { color: #8c1515; }
+@media (min-width: 768px) and (max-width: 1100px) {
+  .table-wrap { overflow-x: auto; }
+  .course-table { min-width: 960px; }
+}
+@media (max-width: 767px) {
+  .navbar-nav { width: 100%; }
+  .english-title { padding: 0 18px; }
+  .course-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .table-wrap { overflow-x: visible; }
+  #schedule td:nth-of-type(1):before { content: "序次"; }
+  #schedule td:nth-of-type(2):before { content: "学时"; }
+  #schedule td:nth-of-type(3):before { content: "讲座"; }
+  #schedule td:nth-of-type(4):before { content: "阅读资料"; }
+  #schedule td:nth-of-type(5):before { content: "相关开放工程"; }
+  #schedule td:nth-of-type(3), #schedule td:nth-of-type(4), #schedule td:nth-of-type(5) { padding: 10px 12px 12px; }
+  #schedule td:nth-of-type(3):before, #schedule td:nth-of-type(4):before, #schedule td:nth-of-type(5):before { position: static; display: block; width: auto; margin-bottom: 5px; padding: 0; font-weight: 600; }
+  .lesson-readings ul { padding-left: 20px; }
+  #assessment td:nth-of-type(1):before { content: "考核项目"; }
+  #assessment td:nth-of-type(2):before { content: "内容"; }
+  #assessment td:nth-of-type(3):before { content: "占比"; }
+  #assessment td:nth-of-type(4):before { content: "截止日期"; }
+}
+@media (max-width: 480px) {
+  .course-facts { gap: 8px; }
+  .course-facts strong { font-size: 16px; }
+}
